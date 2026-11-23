@@ -122,7 +122,7 @@ For the longer horizon — terrain milestones, the Garmin Connect IQ data field 
 - [ ] Toggle between kilometres and metres, and miles and yards
 - [ ] Elevation profile per segment
 - [ ] Support for GPX conventions beyond Openrunner
-- [ ] Garmin Connect IQ data field (see the [constraints](./docs/software-guidebook.md#4-constraints) in the guidebook)
+- [ ] Garmin Connect IQ data field (see the [constraints](./docs/software-guidebook.md#4-constraints) in the guidebook; a first spike is in [garmin/](./garmin/), a private submodule, see [CONTRIBUTING.md](./CONTRIBUTING.md#5-the-garmin-data-field-private-submodule))
 - [ ] Accounts and login (for example Auth0), and saving analysed routes online. This is the first feature that needs a real backend, and it needs its own privacy review, because stored routes reveal home locations. Until then the app stays static, with no backend.
 
 ## 5. Learn more
@@ -131,6 +131,6 @@ The [software guidebook](./docs/software-guidebook.md) describes what the system
 
 ## 6. Contribute
 
-Read [CONTRIBUTING.md](./CONTRIBUTING.md) to get involved and [AGENTS.md](./AGENTS.md) for the working agreements. Documentation lives in the repository and changes in the same commit as the behaviour it describes, so update the README, the guidebook or an ADR when your change affects them.
+Read [CONTRIBUTING.md](./CONTRIBUTING.md) to get involved and [AGENTS.md](./AGENTS.md) for the working agreements. The Garmin data field in [garmin/](./garmin/) is a separate private repository, included as a Git submodule; [CONTRIBUTING.md](./CONTRIBUTING.md#5-the-garmin-data-field-private-submodule) explains how to get access. Documentation lives in the repository and changes in the same commit as the behaviour it describes, so update the README, the guidebook or an ADR when your change affects them.
 
 <img src="./public/img/tigerlegs-logo.png" alt="TIGERLegs logo: a tiger head with a blue and green GPS route in its stripes, next to the name" width="720">
