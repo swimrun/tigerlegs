@@ -1,0 +1,3 @@
+[submodule "garmin-data-screen"]
+	path = garmin-data-screen
+	url = https://github.com/bartvanderwal/tigerlegs-garmin.git
