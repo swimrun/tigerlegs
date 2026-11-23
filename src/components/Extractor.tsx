@@ -9,6 +9,7 @@ import { haversineDistance } from "../shared/distance-calculator.ts";
 import { Trans } from "react-i18next";
 import { i18nInstance } from "../client/i18n.ts";
 import { localizeNumber } from "../client/numbers.ts";
+import { courseNotice } from "../client/course-kind.ts";
 import type { GPXData, StrategyName, Trackpoint } from "../shared/types.ts";
 import CourseMap from "./CourseMap.tsx";
 import LegsBar from "./LegsBar.tsx";
@@ -244,6 +245,8 @@ export default function Extractor({ base }: { base: string }) {
   const points = course && course.trackIndex >= 0 ? course.gpx.tracks[course.trackIndex].trackpoints : EMPTY_POINTS;
   const visible = useMemo(() => course?.analysis?.segments.filter(s => includeBreaks || s.type !== "unclassified") ?? [], [course?.analysis, includeBreaks]);
   const times = useMemo(() => timeSummary(points), [points]);
+  // A file that is not a swimrun: only a run (decided by the water, so only with terrain data) or only a swim.
+  const kindNotice = useMemo(() => courseNotice(course?.analysis?.segments ?? [], points, course?.water, strategies.includes("landscape")), [course?.analysis, course?.water, points, strategies]);
   // The date of the first timestamp: a date that each language writes in its own way.
   const recordedAt = useMemo(() => {
     const first = Date.parse(points[0]?.timestamp ?? "");
@@ -302,6 +305,7 @@ export default function Extractor({ base }: { base: string }) {
           ? <button type="button" id="terrain-off" className="underline" onClick={() => void toggleStrategy("landscape", false)}>{t("terrainOff")}</button>
           : <button type="button" id="terrain-ask" className="underline" onClick={() => setTerrainAsk(true)}>{t("terrainAsk")}</button>}
       </p>}
+      {kindNotice && <p id="course-kind" role="status" className="mt-2 rounded border border-amber-300 bg-amber-50 p-2 text-sm text-stone-800">{kindNotice === "run-only" ? t("runOnly") : t("swimOnly")}</p>}
       {warning && <p id="point-warning" role="status" className="mt-2 rounded border border-amber-300 bg-amber-50 p-2 text-sm text-stone-800">{warning}</p>}
       {notice && <p id="notice" role="status" className="mt-2 rounded border border-amber-300 bg-amber-50 p-2 text-sm text-stone-800">{notice}</p>}
       <p id="message" role="alert" className="mt-2 text-sm font-medium text-red-700">{message}</p>

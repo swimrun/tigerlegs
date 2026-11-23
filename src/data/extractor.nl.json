@@ -85,5 +85,7 @@
     "run": "Lopen",
     "break": "Pauze",
     "leg": "deel"
-  }
+  },
+  "runOnly": "Dit lijkt geen swimrun maar enkel een run.",
+  "swimOnly": "Dit is geen swimrun, dit lijkt een pure swim."
 }

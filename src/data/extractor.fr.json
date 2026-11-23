@@ -85,5 +85,7 @@
     "run": "Course",
     "break": "Pause",
     "leg": "tronçon"
-  }
+  },
+  "runOnly": "Cela ne ressemble pas à un swimrun, seulement à une course à pied.",
+  "swimOnly": "Ce n'est pas un swimrun, cela ressemble à une nage pure."
 }
