@@ -1,6 +1,6 @@
 # Launch TigerLegs app
 
-Twee delen. **Deel 1** gaat op maandagochtend 30-11 om 6:00 online, **deel 2** een week later, op ma 7 december. Zodat ik wat eerste feedback kan verwerken.
+Twee delen. **Deel 1** gaat op maandagochtend 30-11 om 6:00 online, **deel 2** later, misschien op ma 7 december. Zodat ik wat eerste feedback kan verwerken.
 
 ---
 
@@ -12,46 +12,51 @@ Twee delen. **Deel 1** gaat op maandagochtend 30-11 om 6:00 online, **deel 2** e
 
 ## Het korte nieuws
 
-Terwijl ik dit schrijf is er ijspret in Nederland en is de lokale ijsbaan nog open. Kortom: het is verre van swimrun weer. Maar Ötillö heeft de vooraanmelding voor het WK SwimRun 2027 geopend! In 2025 deden Sander en ik samen mee, in 2026 hebben we een jaar overgeslagen. Nu hebben Sander en ik ons weer ingeschreven… maar niet samen. Hoe dat zit? Dat stond al in Sanders laatste blogpost, [De grote WK-tombola](https://from0tillotillo.substack.com/p/de-grote-wk-tombola) van 2 november. Hij sloot hem af met: “Maar de voorlopige consensus is toch dat er geswingd wordt: Bart en Robert-Jan gaan een duo vormen en Raf en ik ook. Dat wordt dus grotere paddles kopen en meer trainen…” Geswingd, oftewel van partner gewisseld. Dus Sander gaat met Raf, een oud-wedstrijdzwemmer, en ik met Robert-Jan, met wie ik graag onverhard loop. Samen blijven we Team Groot Rondje Eilanden, alleen nu met twee duo’s. Wie dat bij wie hoort, lees je verderop.
+Terwijl ik dit schrijf is er ijspret in Nederland en is de lokale ijsbaan nog open. Kortom: het is verre van swimrun weer. Maar Ötillö heeft de vooraanmelding voor het WK SwimRun 2027 geopend! In 2025 deden Sander en ik samen mee, in 2026 hebben we een jaar overgeslagen. Nu hebben Sander en ik ons weer ingeschreven… maar niet samen. Hoe dat zit? Dat stond al in Sanders laatste blogpost, [De grote WK-tombola](https://from0tillotillo.substack.com/p/de-grote-wk-tombola) van 2 november. Die sloot hij af met:
+
+> “Maar de voorlopige consensus is toch dat er geswingd wordt: Bart en Robert-Jan gaan een duo vormen en Raf en ik ook. Dat wordt dus grotere paddles kopen en meer trainen…”
+
+Geswingd, oftewel van partner gewisseld. Dus Sander gaat met Raf, een voormalig topzwemmer, en ik met Robert-Jan, fellow trail liefhebber. Samen blijven we Team Groot Rondje Eilanden, alleen nu met twee duo’s.
 
 ![Schermafbeelding van de Race Briefing Movie van het 20e ÖTILLÖ Swimrun World Championship op YouTube: teams rennen in rijen door een bos](otillo-world-championship-race-briefing-movie.png)
 
-*20th ÖTILLÖ Swimrun World Championship - Race Briefing Movie*. Bron: [YouTube](https://www.youtube.com/watch?v=I9jISRoOjM4)
-https://otilloswimrun.com/races/otillo-swimrun-world-championship-sweden/
+*20th ÖTILLÖ Swimrun World Championship - Race Briefing Movie*. Bron: [YouTube](https://www.youtube.com/watch?v=I9jISRoOjM4), via [de WK-pagina](https://otilloswimrun.com/races/otillo-swimrun-world-championship-sweden/).
 
-Of we genoeg punten hebben, maakt de organisatie bekend op woensdag 23 december, ook wel ‘SwimRun Christmas’, een term die de LowTideBoyz introduceerden ([aflevering 157](https://lowtideboyz.com/podcast/2022-world-champions-team-ark-swimrun-hugo-and-max), 5 januari 2023). #afkloppen. De organisatie heeft dit bekendmakingsmoment sinds het WK vorig jaar (20e editie!) zelfs naar voren gehaald om beter te kloppen met die naam; vanaf februari naar net voor Kerstmis.
+Of we genoeg punten hebben, maakt de organisatie bekend op woensdag 23 december. Deze dag noemen ze nu ook wel ‘SwimRun Christmas’, een term die de LowTideBoyz introduceerden ([aflevering 157](https://lowtideboyz.com/podcast/2022-world-champions-team-ark-swimrun-hugo-and-max), 5 januari 2023). #afkloppen. Sinds het WK vorig jaar (de 20e editie!) heeft de organisatie dit moment zelfs naar voren gehaald, van februari naar vlak voor Kerst, zodat het beter bij die naam past.
 
 ![Schermafbeelding van de Ötillö-pagina over deelname aan het WK: alleen op uitnodiging, op basis van rankingpunten](otillo-world-championship-participation-page.png)
 
 *Schermafbeelding van de Ötillö-website ([bron](https://otilloswimrun.com/otillo-world-championship-2027-wildcard-application/)).*
 
-Ook een flink aantal andere Nederlandse teams meldden zich al aan, ook WK 2026-gangers, onder wie Abel & Deborah.
+Ook een flink aantal andere Nederlandse teams meldde zich al aan, waaronder WK 2026-gangers zoals Abel & Deborah. Na de enorme groei van 1, naar 2 naar 4 teams gaan er volgend jaar wellicht zelfs NOG meer NL teams naar Zweden!
 
-> Abel in de Ötillö WK 2027 appgroep: "En **Oet Deep'n** is ook weer ingeschreven 🥳"
+> Abel in de Ötillö WK 2027 appgroep: “En **Oet Deep’n** is ook weer ingeschreven 🥳”
 
-En Ernest en Joost van SwimRun Dordrecht meldden het als allereerste: “Yes!! Swimrun Dordrecht is ingeschreven 🟢”. Meteen op vrijdag 13 november. Vrijdag de 13e; die durven! Ook Ailsa en Martijn hebben zich aangemeld en een wildcardverzoek ingediend, wat je gezien de pijn in Ailsa’s [verslag van het WK 2026](https://from0tillotillo.substack.com/p/een-persoonlijke-reflectie) (16 november) misschien niet had verwacht. Maar ze hebben toch ook genoten.
+Ernest en Joost van SwimRun Dordrecht meldden het als allereerste:
 
-Commentaar in de appgroep was: "Leuk dat jullie weer plannen hebben, Ailsa! Na het lezen van je verslag van dit jaar had ik het ook wel begrepen als één keer genoeg was…"
+> “Yes!! Swimrun Dordrecht is ingeschreven 🟢”. 
 
-Ailsa: "😂 waarop ik zeg… nu gaan we voor een mooie ervaring 😬"
+En dat meteen op vrijdag 13 november; vrijdag de 13e! Die durven! Ook Ailsa en Martijn hebben zich aangemeld en een wildcardverzoek ingediend, wat sommigen gezien de pijn in Ailsa’s [verslag van het WK 2026](https://from0tillotillo.substack.com/p/een-persoonlijke-reflectie) (16 november) misschien niet hadden verwachten.
 
-Ik ben benieuwd of er wellicht nog meer gaan volgen. Laat het ons zeker weten! En hopelijk kunnen we komend jaar ook weer aandacht besteden aan de wat kortere afstanden 😉, maar dat volgt in latere blogs.
+Commentaar in de appgroep was: “Na het lezen van je verslag van dit jaar had ik het ook wel begrepen als één keer genoeg was…”
+
+Ailsa: “😂 waarop ik zeg… nu gaan we voor een mooie ervaring 😬”
+
+Ik denk dat ze stiekem toch ook wel hebben genoten. Ik ben benieuwd of er wellicht nog meer gaan volgen. Laat het ons zeker weten! En hopelijk kunnen we komend jaar ook weer aandacht besteden aan de wat kortere afstanden 😉, maar dat volgt in latere blogs.
 
 ## Choose your adventure!
 
-Het WK is “by invitation only”, op basis van rankingpunten. Dat klinkt als een race, en ik race ook best graag een beetje: lekker de grens opzoeken, ieder op zijn eigen niveau. Maar dan wel door de natuur. Bij triathlon denk ik sneller aan een boei, een pylon en een tijd. Bij swimrun denk ik aan dat ene stuk waar je samen het water uit kwam en je maatje zei: ‘Volgens mij moeten we dáár weer erin.’ Voor mij is swimrun dus allebei: een beetje racen, maar vooral een avontuur. Op de Ötillö-pagina staat zelfs een knop met “Start your adventure”. Wie wil zien hoe dat eruitziet, kijkt de [Race Briefing Movie van het 20e ÖTILLÖ Swimrun World Championship](https://www.youtube.com/watch?v=I9jISRoOjM4) (via [de WK-pagina](https://otilloswimrun.com/races/otillo-swimrun-world-championship-sweden/)).
+Het WK is “by invitation only”, op basis van rankingpunten. Dat klinkt als een race, en ik race ook best graag een beetje: lekker de grens opzoeken, ieder op zijn eigen niveau. Maar dan wel door de natuur. Bij triathlon denk ik sneller aan een boei, een pylon en een tijd. Bij swimrun denk ik aan dat ene stuk waar je samen het water uit kwam en je maatje zei: ‘Volgens mij moeten we dáár weer erin.’ Voor mij is swimrun dus allebei: een beetje racen, maar vooral een avontuur. Op de Ötillö-pagina staat zelfs een knop met “Start your adventure”. Wie wil zien hoe dat eruitziet: kijk de [Race Briefing Movie van het 20e ÖTILLÖ Swimrun World Championship](https://www.youtube.com/watch?v=I9jISRoOjM4) (via [de WK-pagina](https://otilloswimrun.com/races/otillo-swimrun-world-championship-sweden/)).
 
 ## Waarom een tool?
 
-Dat avontuur wil ik graag toegankelijker maken. Daarom bouw ik **TigerLegs**, een swimrun ‘app’ (website/webapplicatie). Hij is nog een bèta in ontwikkeling, maar er staat al iets online wat je kunt bekijken: https://swimrun.group/tigerlegs/
-
-Het begint met een vraag die ik steeds had. Je krijgt van je swimrunmaatje een GPX: ‘Deze doen?’ Twintig kilometer, mooie route. Maar hoeveel daarvan zwemmen we, en waar zit de langste oversteek? Daar wil ik snel antwoord op.
+Je krijgt van je swimrunmaatje een GPX: ‘Deze doen?’ Twintig kilometer, mooie route. Maar hoeveel daarvan zwemmen we, en waar zit de langste oversteek? Daar wil ik snel antwoord op, en ik wil dat avontuur toegankelijker maken. Daarom bouw ik **TigerLegs**, een swimrun ‘app’ (website/webapplicatie). Hij is nog een bèta in ontwikkeling, maar er staat al iets online wat je kunt bekijken: https://swimrun.group/tigerlegs/
 
 ## Wat kan de bèta nu al?
 
 Je opent een GPX-bestand en krijgt een kaart met daarnaast de afstanden per onderdeel: zwemmen in meters, lopen in kilometers. Klik op een afstand en je ziet welk stuk van het parcours erbij hoort. Onder de tabel staat een korte samenvatting: het **aantal swims en runs**, de **totale afstand** en **de langste swim en de langste run**. Een kilometer zwemmen verdeeld over vijf oversteekjes voelt heel anders dan één keer een kilometer.
 
-Hij is nog een bèta. Zo ziet TigerLegs op het standaardparcours van Het Rondje Eilanden nog een paar zwemstukken als lopen. Dat ga ik verbeteren, en daar kan ik jouw hulp bij gebruiken.
+Zo ziet TigerLegs op het standaardparcours van Het Rondje Eilanden nog een paar zwemstukken als lopen. Dat ga ik verbeteren, en daar kan ik jouw hulp bij gebruiken.
 
 Op de site experimenteer ik ook met een nieuwe vorm van gebruikersinterface: een chat (ROAARRS) die is geïntegreerd met de trainingsweek. Ik test het zelf nog, maar ben ook benieuwd wat jij ervan vindt.
 
@@ -63,7 +68,7 @@ In de app heb ik een aantal best practices verwerkt, die ik zelf als swimrunner 
 
 *De Rhederlaag in TigerLegs: afgerond, met onderaan het aantal, het totaal en de langste swim en run.*
 
-Waarom? Een parcours moet je kunnen onthouden, en met ronde getallen gaat dat makkelijker. Neem het laatste stuk van Het Rondje Eilanden vanaf eiland 8: swims van 50, 2 × 150 en 3 × 50 meter, en runs van 800, 900, 100, 150, 300 en 350 meter. Dat leer je in een paar seconden. Met 47, 163 en 148 lukt dat niet. Het totaal onder de tabel rekent TigerLegs wel uit de exacte afstanden. De afweging staat in het Guidebook (ADR-0023).
+Waarom? Een parcours moet je kunnen onthouden, en met ronde getallen gaat dat makkelijker. Neem het laatste stuk van Het Rondje Eilanden vanaf eiland 8: swims van 50, 2 × 150 en 3 × 50 meter, en runs van 800, 900, 100, 150, 300 en 350 meter. Als je dit een beetje stampt, dan lukt dat wel. Met getallen als 47, 163 en 148 lukt dat niet. Mij niet in ieder geval. Nog los van het feit dat een teamgenoot die je onderweg vertelt dat de volgende swim 163 meter is je ook raar zal aankijken 😉. Het totaal onder de tabel rekent TigerLegs wel uit de exacte afstanden. De afweging staat in het Guidebook (ADR-0023).
 
 ## Een horloge hoeft niet
 
@@ -85,38 +90,49 @@ Terug naar het WK, want die twee duo’s hebben ook een naam: **TGRE Arms** (San
 
 ![TGRE Arms zwemt als twee tijgers door een mistig meer, TGRE Legs rent als twee tijgers over de rotsige oever](tgre-arms-and-legs-tigers.png)
 
+*TGRE Arms en TGRE Legs, als tijgers: Arms zwemt, Legs rent.*
+
 We hebben lang over de namen getwijfeld en er veel berichtjes over gestuurd. Sander deed zelfs een oproep of mensen nog ideeën hadden. Op tafel lagen ‘TGRE 1’ en ‘TGRE 2’, en ‘TGRE Swingers A’ en ‘TGRE Swingers B’. Ook een optie: **TGRE Bengal** en **TGRE Siberië**, naar de Bengaalse tijger voor de zwemmers en de Siberische voor de lopers. Bengaalse tijgers zwemmen echt: in een studie met zes gevolgde tijgers in de Sundarbans staken ze gemiddeld zo’n vijf watergeulen van meer dan 30 meter per dag over ([PLOS ONE, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4822765)). Het werd uiteindelijk Arms en Legs.
 
 ![Poster “TGRE Arms × TGRE Legs – The whole deal – op weg naar WK SwimRun 2027”: twee swimrunners stappen spetterend uit het water bij een rotskust, met een kleine tijger op de heuvel](tgre-arms-x-legs-the-whole-deal-poster.png)
 
-TigerLegs, dat eind oktober zijn naam kreeg (daarvoor heette het `gpx-to-swimrun-segments`), past daar mooi bij. ‘Leg’ is in swimrun ook het woord voor een stuk van het parcours, een swim of een run, oftewel een segment. TigerLegs knipt een parcours in zulke legs. En voor wie van vergezochte afkortingen houdt: *Terrain-Informed Gpx Extractor: LEts Go Swimrun!* Ik ben docent hbo-ICT en softwaredeveloper, en wilde die twee eens combineren. De code staat open source op GitHub ([project](https://github.com/swimrun/tigerlegs), [Guidebook](https://swimrun.group/tigerlegs/guidebook.html)).
+*TGRE Arms × TGRE Legs: The whole deal, op weg naar het WK SwimRun 2027.*
 
-## Deze winter bouwen, van de zomer los
+Een deel van deze plaatjes is met AI gemaakt of bewerkt: CRAP, oftewel Computer Rendered Artificial Pictures 😉. Niet alles wat er raar uitziet is trouwens AI: de pullbuoy tussen mijn benen staat ook zo op de originele foto. Zelf een beetje Disney of Pixar spelen vind ik wel geweldig, maar het is niet gratis: bij het zwaarste model kost één plaatje volgens onderzoek ongeveer een smartphonelading aan stroom, bij andere modellen gemiddeld minder ([MIT Technology Review, 2023](https://www.technologyreview.com/2023/12/01/1084189/making-an-image-with-generative-ai-uses-as-much-energy-as-charging-your-phone/)).
+
+TigerLegs, dat eind oktober zijn naam kreeg (daarvoor heette het `gpx-to-swimrun-segments`), past daar mooi bij. ‘Leg’ is in swimrun ook het woord voor een stuk van het parcours, een swim of een run, oftewel een segment. TigerLegs knipt een parcours in zulke legs. 
+
+En voor wie van ietwat vergezochte afkortingen houdt: *Terrain-Informed Gpx Extractor: LEts Go Swimrun!* ‘There is no I in team’, en ook niet in TGRE 😉. Maar in TigerLegs zit wel een I: die van je persoonlijke planning, en die van ‘Informed’. Ik ben docent hbo-ICT en softwaredeveloper, en wilde die twee eens combineren. Voor eventuele fellow nerds: de broncode (JavaScript/TypeScript/NodeJS)staat open source op GitHub ([project](https://github.com/swimrun/tigerlegs), [Guidebook](https://swimrun.group/tigerlegs/guidebook.html)).
+
+## Deze winter bouwen, van de zomer los!
 
 Die ondertitel geldt drie keer.
 
 **De app** is nog in ontwikkeling. Ik hoop dat hij in het voorjaar of de zomer goed bruikbaar is, als we weer buiten kunnen swimrunnen.
 
-**Deze blog** haalt input op bij een kleine groep geïnteresseerden die zich aanmeldt. De SwimRun-huiskamer en het aantal lezers zijn niet groot: meer dan honderd lezers, maar slechts een deel is actief swimrunner, en een deel traint lekker zonder horloge. Wil je meedenken of testen? Gebruik de deelknop bij deze post, stuur de mail door of deel de link. Op [swimrun.group](https://swimrun.group) vind je de link naar de WhatsApp-community met alle kanalen en groepen, en voor Signal de links naar de afzonderlijke groepen (een beheerder laat je toe, om bots te weren). Ik vraag iedereen ook kort om input, nu ook via Signal.
-
 **Onze conditie** moet nog veel worden opgebouwd. ‘How’s the mind, how is the body?’ vragen de LowTideBoyz vaak in hun podcast. Mijn antwoord: ik voel me nog niet zo topfit, het is druk op het werk en ik ben wat verkouden. Maar dat heeft denk ik iedereen. Sander heeft nu een snellere partner, in ieder geval met zwemmen, en moet zijn drukke coachingbaan combineren met zelf trainen.
 
-Mijn tussendoelen: in februari de Trail de Syberie, samen met Robert-Jan. In april gaan Robert-Jan, Raf en Sander naar Ötillö Mallorca. Ik loop dan hopelijk weer een lange Ardennentrail, in een weekend, want ik kan er niet een hele week tussenuit naar Spanje. In mei doen we met z’n vieren samen een swimrun, een race of een training, misschien in de Ardennen.
+**Deze blog** haalt input op bij een kleine groep geïnteresseerden die zich aanmeldt. De SwimRun-huiskamer en het aantal lezers zijn niet groot: meer dan honderd lezers, maar slechts een deel is actief swimrunner, en een deel traint lekker zonder horloge. Wil je meedenken of testen? Gebruik de deelknop bij deze post, stuur de mail door of deel de link. Op [swimrun.group](https://swimrun.group) vind je de link naar de WhatsApp-community met alle kanalen en groepen, en voor Signal de links naar de afzonderlijke groepen (een beheerder laat je toe, om bots te weren).
+
+Mijn persoonlijke sportieve doelen: in februari de Trail de Syberie, samen met Robert-Jan. In april gaan Robert-Jan, Raf en Sander naar Ötillö Mallorca. Ik loop dan hopelijk weer een lange Ardennentrail, in een weekend, want ik kan er niet een hele week tussenuit naar Spanje. In mei doen we met z’n vieren samen een swimrun, een race of een training, misschien in de Ardennen.
+
+Ik ben bezig een jaarplanning te maken, en in Tigerlegs zit ook een kleine trainingstool, wellicht dat ik die uitbreid. Alhoewel ik dan ook wel aansluit bij bestaande tools die het al veel beter doen, zoals Intervals.icu, Strava, Garmin Connect, Liftosaurus, Augo... Maar daarover meer in deel twee van deze post.
 
 ![Intervals.icu: jaarplanning van 23 november 2026 tot 12 september 2027 met blokken Base, Build en Peak, en de trainingsweek van 30 november tot 6 december eronder](intervals-icu-year-plan-and-training-week.png)
-Experimenting: Een schema/jaarplanning gebouwd met Claude en Intervals.icu MCP server (zie: https://intervals.icu/planbuilder)
 
-## Wie heeft er een GPX voor me?
+*Een jaarplanning, gebouwd met Claude en de Intervals.icu MCP-server (zie de [planbuilder](https://intervals.icu/planbuilder)).*
+
+## Wie heeft er een Swimrun GPX voor me?
 
 **Probeer de bèta** met een van de voorbeelden, of met een parcours of trainingsrondje dat je goed kent. Ik ben vooral benieuwd naar bestanden waarvan je zelf weet waar de wissels zitten. Maakt TigerLegs van twee zwemmetjes één lange zwem? Zet hij een wissel op de verkeerde plek? Of mist hij precies het korte oversteekje dat jouw rondje zo leuk maakt? Laat het me weten in de reacties, of [maak een issue aan op GitHub](https://github.com/swimrun/tigerlegs/issues). Je mag me het GPX-bestand ook rechtstreeks sturen.
 
-**Volgende week** in deel 2: korte swims, zoals de twee oversteekjes bij ‘Skull Island’ (mijn naam voor een schiereiland aan het eind van de Rhederlaag), de Garmin-app, de chat ROAARRS en de trainingsweek, met plannen over meer weken (een basisblok, een racespecifiek blok). En wat ik met jullie reacties heb gedaan.
-
 ![Banner “Garmin Connect IQ data field – TigerLegs”: een rennende tijger, een zwemmende tijger met TGRE-pet en twee apen met een horloge dat “RUN 4/14, NEXT SWIM” toont](tigerlegs-garmin-connect-iq-data-field-banner.png)
+
+*Garmin programmeer je in ‘Monkey C’. Vandaar de jungle 😉.*
 
 ---
 
-# DEEL 2 (volgende week)
+# DEEL 2 (later)
 
 # TigerLegs deel 2: Skull Island, een Garmin en ROAARRS
 
@@ -142,6 +158,10 @@ https://www.rockmanswimrun.com/rockman-info
 
 Tijdens een wedstrijd wil ik soms gewoon even op mijn pols kijken. Hoe ver is het nog tot de volgende wissel? En hoe lang is de zwem die eraan komt? Dat is het idee achter de **Garmin-app** waar ik nu aan werk. Vooral handig als de afstanden op m’n paddle alweer half zijn weggeveegd.
 
+![Twee oranje swimrun-paddles met afstanden van swims en runs er met stift op geschreven, met onderaan de totalen 24,8 en 6100](swim-paddle-hieroglyphics-laffrey-distances.png)
+
+*Swim Paddle Hieroglyphics, zoals de LowTideBoyz het noemen: de afstanden van de swims en runs op je paddle ([Löw Tide Böyz, 2022](https://lowtideboyz.com/podcast/swimrun-201-swim-paddle-hieroglyphics)).*
+
 **Heb je een Garmin en wil je straks testen? Laat hieronder even weten welk model je hebt.** Ik zoek juist mensen met verschillende horloges. Later wil ik ook kijken wat er mogelijk is met Apple Watch, Coros en andere merken waar je als ontwikkelaar iets voor kunt maken. En heb je geen horloge? Ook goed. Ook dan moet TigerLegs bruikbaar zijn.
 
 Als de Garmin-app goed werkt, wil ik kijken of ik er op termijn een betaalde app van kan maken. Daarmee hoop ik een deel van de hostingkosten terug te verdienen en verder te bouwen aan bijvoorbeeld swimrunprofielen op de website. Op de site zit ook al een eenvoudige chat, ROAARRS, want dat schijnt tegenwoordig verplicht te zijn. 😉 En ik werk aan een functie waarmee je een trainingsweek kunt samenstellen. Die wil ik uitbreiden naar meer weken, zodat je op langere termijn kunt plannen volgens de pyramidale trainingsleer: een basisblok, een racespecifiek blok, op mesocyclusniveau. Die twee zijn allebei nog in ontwikkeling.
@@ -164,6 +184,8 @@ Bart
 
 - Niemantsverdriet, T. (2026, 28–29 november). ‘Lopen is geen sport, maar een manier van reizen’. *NRC*, pp. 28–29.
 - Radboud Universiteit. (2025, 22 januari). *Nieuw sociaal netwerk als antwoord op ‘desastreuze’ invloed Facebook*. https://www.ru.nl/diensten/recharge/overzicht/nieuw-sociaal-netwerk-als-antwoord-op-desastreuze-invloed-facebook
+- Löw Tide Böyz. (2022, 13 januari). *Swimrun 201: Swim paddle hieroglyphics* [Audio podcast episode]. In *Löw Tide Böyz – A Swimrun Podcast*. https://lowtideboyz.com/podcast/swimrun-201-swim-paddle-hieroglyphics
+- MIT Technology Review. (2023, 1 december). *Making an image with generative AI uses as much energy as charging your phone*. https://www.technologyreview.com/2023/12/01/1084189/making-an-image-with-generative-ai-uses-as-much-energy-as-charging-your-phone/
 - Goodhart’s law. (n.d.). In *Wikipedia*. https://en.wikipedia.org/wiki/Goodhart%27s_law
 
 ---
@@ -219,19 +241,11 @@ Zie bestand: `test-data/het-rondje-eilanden-vinkeveen.gpx`.
 ## Tijger bijlagen
 
 ### Bengaalse tijger
-![Een brullende Bengaalse tijger](bengal-tiger-roaring.png)
-
-Bron: https://www.ndtv.com/webstories/feature/the-royal-bengal-tiger-facts-about-indias-national-animal-25855
-
 https://nl.wikipedia.org/wiki/Bengaalse_tijger
 
 ![Een Bengaalse tijger loopt over een zandpad](bengal-tiger-walking.png)
 
 ### Siberische tijger
-
-![Een Siberische tijger ligt in de sneeuw](siberian-tiger-resting-snow.png)
-
-Bron: https://www.nationalgeographic.com/animals/mammals/facts/siberian-tiger
 
 ![Een Siberische tijger loopt door de sneeuw](siberian-tiger-walking-snow.png)
 https://nl.wikipedia.org/wiki/Siberische_tijger
