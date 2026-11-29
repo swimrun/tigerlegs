@@ -76,6 +76,8 @@
     "boundaryConflict": " · Conflit de limite",
     "conflictTitle": "{strategies} ne sont pas d'accord au point {index} ; résolu par {resolvedBy}",
     "total": "Total",
+    "count": "Nombre",
+    "longest": "Plus long",
     "swim": "nage",
     "run": "course"
   },

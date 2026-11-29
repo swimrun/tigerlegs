@@ -355,10 +355,27 @@ it("calculateTotals - sums all swim and run distances with rounding", () => {
   expect(totals.totalSwimM).toEqual("2600");
 });
 
+it("calculateTotals - counts segments and finds the longest swim and run", () => {
+  const totals = calculateTotals([
+    makeSegment({ number: 1, type: "run", distanceKm: 5.23 }),
+    makeSegment({ number: 2, type: "swim", distanceKm: 0.387 }),
+    makeSegment({ number: 3, type: "run", distanceKm: 1.37 }),
+    makeSegment({ number: 4, type: "swim", distanceKm: 2.22 }),
+    makeSegment({ number: 5, type: "unclassified", distanceKm: 9 }),
+  ]);
+  expect(totals.runCount).toEqual(2);
+  expect(totals.swimCount).toEqual(2);
+  expect(totals.longestRunKm).toEqual("5.2");
+  expect(totals.longestSwimM).toEqual("2200");
+});
+
 it("calculateTotals - empty segments returns zeros", () => {
   const totals = calculateTotals([]);
   expect(totals.totalRunKm).toEqual("0.0");
   expect(totals.totalSwimM).toEqual("0");
+  expect(totals.longestRunKm).toEqual("0.0");
+  expect(totals.longestSwimM).toEqual("0");
+  expect(totals.runCount + totals.swimCount).toEqual(0);
 });
 
 it("calculateTotals - only run segments", () => {

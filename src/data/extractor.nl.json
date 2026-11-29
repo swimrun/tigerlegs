@@ -76,6 +76,8 @@
     "boundaryConflict": " · Grensconflict",
     "conflictTitle": "{strategies} zijn het oneens bij punt {index}; opgelost door {resolvedBy}",
     "total": "Totaal",
+    "count": "Aantal",
+    "longest": "Langste",
     "swim": "zwemmen",
     "run": "lopen"
   },

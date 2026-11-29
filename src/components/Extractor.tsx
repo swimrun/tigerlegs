@@ -343,7 +343,7 @@ export default function Extractor({ base }: { base: string }) {
           </>}
         </div>
         <p id="segment-help" className="px-3 py-2 text-xs text-stone-600">{t("segmentHelp")}</p>
-        <SegmentTable segments={visible} totals={course?.analysis?.totals ?? { totalRunKm: "0.0", totalSwimM: "0" }}
+        <SegmentTable segments={visible} totals={course?.analysis?.totals ?? { totalRunKm: "0.0", totalSwimM: "0", runCount: 0, swimCount: 0, longestRunKm: "0.0", longestSwimM: "0" }}
           conflicts={course?.analysis?.conflicts ?? []} config={{ swimFirst, showCumulative }}
           active={active} selected={selected} select={select} preview={setHovered} clear={() => { setSelected(null); setHovered(null); }} />
       </div>

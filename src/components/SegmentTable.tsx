@@ -55,9 +55,19 @@ export default function SegmentTable(props: Props) {
         </tr>;
       })}
     </tbody>
-    <tfoot><tr id="totals-row"><td>{t("table.total")}</td>
-      {types.map(type => <td key={type}>{num(type === "swim" ? totals.totalSwimM : totals.totalRunKm)}</td>)}
-      {config.showCumulative && <td>{num(rows.at(-1)?.cumulativeKm ?? "0.0")}</td>}
-      <td>—</td><td>—</td></tr></tfoot>
+    <tfoot>
+      <tr id="count-row"><td>{t("table.count")}</td>
+        {types.map(type => <td key={type}>{type === "swim" ? totals.swimCount : totals.runCount}</td>)}
+        {config.showCumulative && <td>—</td>}
+        <td>—</td><td>—</td></tr>
+      <tr id="totals-row"><td>{t("table.total")}</td>
+        {types.map(type => <td key={type}>{num(type === "swim" ? totals.totalSwimM : totals.totalRunKm)}</td>)}
+        {config.showCumulative && <td>{num(rows.at(-1)?.cumulativeKm ?? "0.0")}</td>}
+        <td>—</td><td>—</td></tr>
+      <tr id="longest-row"><td>{t("table.longest")}</td>
+        {types.map(type => <td key={type}>{num(type === "swim" ? totals.longestSwimM : totals.longestRunKm)}</td>)}
+        {config.showCumulative && <td>—</td>}
+        <td>—</td><td>—</td></tr>
+    </tfoot>
   </table>;
 }

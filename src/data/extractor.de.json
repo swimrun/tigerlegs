@@ -76,6 +76,8 @@
     "boundaryConflict": " · Grenzkonflikt",
     "conflictTitle": "{strategies} sind sich bei Punkt {index} uneinig; gelöst durch {resolvedBy}",
     "total": "Gesamt",
+    "count": "Anzahl",
+    "longest": "Längste",
     "swim": "Schwimmen",
     "run": "Laufen"
   },

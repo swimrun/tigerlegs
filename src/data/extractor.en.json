@@ -76,6 +76,8 @@
     "boundaryConflict": " · Boundary conflict",
     "conflictTitle": "{strategies} disagree at point {index}; resolved by {resolvedBy}",
     "total": "Total",
+    "count": "Count",
+    "longest": "Longest",
     "swim": "swim",
     "run": "run"
   },

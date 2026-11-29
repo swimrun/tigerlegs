@@ -178,18 +178,29 @@ export function renderTable(
   if (models.length === 0) renderEmptyState(tbody, headings.length);
   const foot = table.tFoot ?? table.createTFoot();
   foot.replaceChildren();
-  const total = foot.insertRow();
-  total.id = "totals-row";
-  total.insertCell().textContent = "Total";
-  for (const type of types) {
-    total.insertCell().textContent = type === "swim"
-      ? totals.totalSwimM
-      : totals.totalRunKm;
-  }
-  if (config.showCumulative) {
-    total.insertCell().textContent = models.at(-1)?.cumulativeKm ?? "0.0";
-  }
-  total.insertCell().textContent = "—";
-  total.insertCell().textContent = "—";
+  const footRow = (id: string, label: string, values: string[], cumulative: string) => {
+    const row = foot.insertRow();
+    row.id = id;
+    row.insertCell().textContent = label;
+    for (const value of values) row.insertCell().textContent = value;
+    if (config.showCumulative) row.insertCell().textContent = cumulative;
+    row.insertCell().textContent = "—";
+    row.insertCell().textContent = "—";
+  };
+  const pick = (swim: string | number, run: string | number) =>
+    types.map((type) => String(type === "swim" ? swim : run));
+  footRow("count-row", "Count", pick(totals.swimCount, totals.runCount), "—");
+  footRow(
+    "totals-row",
+    "Total",
+    pick(totals.totalSwimM, totals.totalRunKm),
+    models.at(-1)?.cumulativeKm ?? "0.0",
+  );
+  footRow(
+    "longest-row",
+    "Longest",
+    pick(totals.longestSwimM, totals.longestRunKm),
+    "—",
+  );
   return { rows, buttons };
 }
