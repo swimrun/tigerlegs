@@ -44,3 +44,6 @@ reports/
 
 # The search index of the last build, copied here so that the development server can search too
 public/pagefind/
+
+# Vitest cache
+.vitest/

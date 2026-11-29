@@ -111,6 +111,30 @@ export const SAMPLE_COURSES: readonly SampleCourse[] = [
     }],
   },
   {
+    id: "drielandenpunt",
+    name: "Trailtje Drielandenpunt",
+    variants: [{
+      id: "run-only-2026-10-18",
+      label: "Run only, 18 October 2026",
+      description: "A trail run near the Drielandenpunt, recorded on 18 October 2026. It is not a swimrun: a demo of the message for a file that has no swim in water.",
+      canonical: true,
+      file: "trailtje-drielandenpunt.gpx",
+      source: "Trailtje_Drielandenpunt.gpx",
+    }],
+  },
+  {
+    id: "eilandje",
+    name: "8 × 400 m around the little island",
+    variants: [{
+      id: "swim-only-2026-07-29",
+      label: "Swim only, 29 July 2026",
+      description: "Eight laps of about 400 m around a small island, swum on 29 July 2026. It is not a swimrun: a demo of the message for a pure swim, which is one leg.",
+      canonical: true,
+      file: "eilandje-swim.gpx",
+      source: "8xca_400_m_rond_het_eilandje.gpx",
+    }],
+  },
+  {
     id: "ruegen",
     name: "Ötillö Rügen",
     variants: [{

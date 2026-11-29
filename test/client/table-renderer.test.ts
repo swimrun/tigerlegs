@@ -45,6 +45,10 @@ it("table pairs runs with swims, with explicit absence at either edge", () => {
   expect(calculateTotals(segments)).toEqual({
     totalRunKm: "6.6",
     totalSwimM: "1500",
+    runCount: 2,
+    swimCount: 2,
+    longestRunKm: "5.2",
+    longestSwimM: "1150",
   });
   const swimFirst = buildTableRows(segments, {
     swimFirst: true,

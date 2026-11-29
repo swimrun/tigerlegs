@@ -76,6 +76,8 @@
     "boundaryConflict": " · Grenzkonflikt",
     "conflictTitle": "{strategies} sind sich bei Punkt {index} uneinig; gelöst durch {resolvedBy}",
     "total": "Gesamt",
+    "count": "Anzahl",
+    "longest": "Längste",
     "swim": "Schwimmen",
     "run": "Laufen"
   },
@@ -85,5 +87,7 @@
     "run": "Laufen",
     "break": "Pause",
     "leg": "Abschnitt"
-  }
+  },
+  "runOnly": "Das sieht nicht nach einem Swimrun aus, sondern nur nach einem Lauf.",
+  "swimOnly": "Das ist kein Swimrun, das sieht nach reinem Schwimmen aus."
 }

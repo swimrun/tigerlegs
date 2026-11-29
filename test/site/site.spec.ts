@@ -18,6 +18,12 @@ async function enableTerrain(page: Page) {
   await page.locator("#use-terrain").click();
 }
 
+/** Opens the sample menu if it is closed: it closes itself when a sample is loaded. */
+async function ensureSamplesOpen(page: Page) {
+  const menu = page.locator("[data-sample-menu]");
+  if (!(await menu.evaluate((element) => (element as HTMLDetailsElement).open))) await menu.locator("summary").click();
+}
+
 /** The sample menu is a closed details element, so that the upload leads the page. */
 async function openSamples(page: Page) {
   await page.locator("[data-sample-menu] summary").click();
@@ -580,4 +586,39 @@ test("on a Dutch Training page the chat can switch the page to English, and the 
   // The talk stays, and the chat now speaks English.
   await expect(page.getByRole("log")).toContainText("Gemini Nano begrijpt geen Nederlands");
   await expect(page.getByRole("textbox", { name: "Your question" })).toBeVisible();
+});
+
+test("a file that is not a swimrun says so: a pure swim, and a run once the terrain data shows that no swim is in water", async ({ page }) => {
+  test.setTimeout(90_000);
+  await page.goto("./");
+  await openSamples(page);
+  await page.locator('[data-sample="eilandje-swim.gpx"]').click();
+  await expect(page.locator("#analysis-status")).toContainText("Analysed");
+  await expect(page.locator("#course-kind")).toHaveText("This is not a swimrun, this looks like a pure swim.");
+  await expect(page.locator("#segments tbody tr")).toHaveCount(1);
+
+  // Water was found, but far from the track: the short "swims" of a walk are not in it.
+  const water = await readFile("test/fixtures/rhederlaag-overpass.json", "utf8");
+  await page.route("**/api/interpreter", route => route.fulfill({ contentType: "application/json", body: water }));
+  await ensureSamplesOpen(page);
+  await page.locator('[data-sample="trailtje-drielandenpunt.gpx"]').click();
+  await expect(page.locator("#analysis-status")).toContainText("Analysed");
+  await expect(page.locator("#course-kind"), "without terrain data the speed alone cannot tell").toHaveCount(0);
+  await enableTerrain(page);
+  await expect(page.locator("#course-kind")).toHaveText("This does not look like a swimrun, only a run.");
+
+  await page.locator("#language-switch").selectOption("nl");
+  await expect(page.locator("#course-kind")).toHaveText("Dit lijkt geen swimrun maar enkel een run.");
+
+  await ensureSamplesOpen(page);
+  await page.locator('[data-sample="rhederlaag-swimrun.gpx"]').click();
+  await expect(page.locator("#analysis-status")).toContainText("geanalyseerd");
+  await expect(page.locator("#course-kind"), "a swimrun gets no notice").toHaveCount(0);
+});
+
+test("the sample tracks on the site carry no heart rate, cadence, power or temperature", async () => {
+  for (const name of await readdir("dist/samples")) {
+    const gpx = await readFile(`dist/samples/${name}`, "utf8");
+    expect(gpx, name).not.toMatch(/<(?:[\w-]+:)?(?:hr|cad|atemp|power)>/);
+  }
 });

@@ -159,12 +159,20 @@ export function groupSegmentsForDisplay(
 export function calculateTotals(segments: Segment[]): SegmentTotals {
   let totalSwimM = 0;
   let totalRunKm = 0;
+  let swimCount = 0;
+  let runCount = 0;
+  let longestSwimM = 0;
+  let longestRunKm = 0;
 
   for (const seg of segments) {
     if (seg.type === "swim") {
       totalSwimM += seg.distanceKm * 1000;
+      swimCount++;
+      longestSwimM = Math.max(longestSwimM, seg.distanceKm * 1000);
     } else if (seg.type === "run") {
       totalRunKm += seg.distanceKm;
+      runCount++;
+      longestRunKm = Math.max(longestRunKm, seg.distanceKm);
     }
   }
 
@@ -174,5 +182,9 @@ export function calculateTotals(segments: Segment[]): SegmentTotals {
   return {
     totalRunKm: roundedRunKm.toFixed(1),
     totalSwimM: String(roundedSwimM),
+    runCount,
+    swimCount,
+    longestRunKm: roundRunDistance(longestRunKm).toFixed(1),
+    longestSwimM: String(roundSwimDistance(longestSwimM)),
   };
 }

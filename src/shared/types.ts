@@ -108,6 +108,12 @@ export interface DisplaySegmentPair {
 export interface SegmentTotals {
   totalRunKm: string;
   totalSwimM: string;
+  runCount: number;
+  swimCount: number;
+  /** Longest single run in km, rounded to 0.1 km */
+  longestRunKm: string;
+  /** Longest single swim in metres, rounded to 50 m */
+  longestSwimM: string;
 }
 
 /** Aid station with position metadata */

@@ -76,6 +76,8 @@
     "boundaryConflict": " · Boundary conflict",
     "conflictTitle": "{strategies} disagree at point {index}; resolved by {resolvedBy}",
     "total": "Total",
+    "count": "Count",
+    "longest": "Longest",
     "swim": "swim",
     "run": "run"
   },
@@ -85,5 +87,7 @@
     "run": "Run",
     "break": "Break",
     "leg": "leg"
-  }
+  },
+  "runOnly": "This does not look like a swimrun, only a run.",
+  "swimOnly": "This is not a swimrun, this looks like a pure swim."
 }

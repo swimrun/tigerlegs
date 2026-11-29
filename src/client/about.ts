@@ -16,17 +16,4 @@ document.addEventListener("astro:page-load", () => {
   globalThis.addEventListener("scroll", updateReveal, { passive: true, signal: abort.signal });
   globalThis.addEventListener("resize", updateReveal, { signal: abort.signal });
   updateReveal();
-
-  // The Instagram embed is only loaded after a click, so visiting the page sends nothing to Meta.
-  document.getElementById("instagram-load")?.addEventListener("click", () => {
-    const slot = document.getElementById("instagram-slot");
-    if (!slot) return;
-    const frame = document.createElement("iframe");
-    frame.src = "https://www.instagram.com/swimrunrhederlaag/embed";
-    frame.title = "Instagram: swimrunrhederlaag";
-    frame.className = "mx-auto h-[640px] w-full max-w-md border-0";
-    frame.loading = "lazy";
-    frame.referrerPolicy = "no-referrer";
-    slot.replaceChildren(frame);
-  });
 });

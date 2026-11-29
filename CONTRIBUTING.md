@@ -1,10 +1,10 @@
 # Contributing to TigerLegs
 
-TigerLegs is currently developed by a small, invited group. The repository is private, so access is by invitation only.
+TigerLegs is open source and the repository is public, so anyone can read, clone and run it. It is currently developed by a small group.
 
 ## 1. Want to help?
 
-Message Bart in the SwimRun huiskamer group. Once you are introduced there, you get access to the repository.
+Message Bart in the SwimRun huiskamer group to get introduced to the group.
 
 ## 2. Working agreements
 
@@ -84,3 +84,18 @@ Use the full path `/usr/bin/log`, because `log` is a built-in command in zsh. Ea
 - A sandbox limits the damage and does not make an app trustworthy. Use no real API key while you test.
 - The profile allows all `localhost` ports. Narrow it to the ports that the log shows.
 - Electron left the files `SingletonCookie`, `SingletonLock` and `SingletonSocket` in the repository root during the first runs. They are not ours: delete them and do not commit them.
+
+## 5. The Garmin data field (private submodule)
+
+The Garmin Connect IQ data field lives in the folder [garmin/](./garmin/), which is a Git submodule: a separate repository that this repository points to at one fixed commit ([.gitmodules](./.gitmodules)). Its own [README](./garmin/README.md) explains what the data field does and how to build it.
+
+The submodule points to `https://github.com/bartvanderwal/tigerlegs-garmin`, a **private repository under Bart's own account**, not to the `swimrun` organisation that holds this repository. So a collaborator of TigerLegs does not automatically get access to it: ask Bart to invite you to that repository as well.
+
+**Why it is private.** The plan is to make the Garmin part of TigerLegs proprietary and paid or freemium, to see whether a small income through the Garmin ecosystem can pay for hosting, development and support. The rest of TigerLegs is open source, for transparency and to promote the sport of swimrun, and later possibly other watch ecosystems such as Apple Watch, Coros, Suunto and Polar. Keeping the Garmin part in a separate repository lets the two have different licences and different access.
+
+What that means for you:
+
+- **Without access, nothing breaks.** The folder stays empty after a normal clone. The site, the back end, the tests and the build do not use it, and the GitHub Actions workflow does not fetch submodules.
+- **With access, clone with the submodule:** `git clone --recurse-submodules <url>`. In a clone you already have, run `git submodule update --init`.
+- **A change to the data field is two commits.** Commit and push inside `garmin/` first, in its own repository. Then commit the new submodule pointer in this repository (`git add garmin`), because this repository only records which commit of the data field it uses. Push the submodule first, or others cannot fetch the commit that the pointer names.
+- **Never commit the signing key.** `developer_key` stays git-ignored, as the data field's README says.

@@ -25,7 +25,7 @@ const meta = {
   component: SegmentTable,
   args: {
     segments,
-    totals: { totalRunKm: "8.3", totalSwimM: "1200" },
+    totals: { totalRunKm: "8.3", totalSwimM: "1200", runCount: 3, swimCount: 2, longestRunKm: "5.2", longestSwimM: "800" },
     config: { swimFirst: false, showCumulative: true },
     conflicts: [],
     active: null,
@@ -43,4 +43,4 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {};
 export const SwimFirst: Story = { args: { config: { swimFirst: true, showCumulative: false } } };
 export const SelectedSegment: Story = { args: { selected: 2, active: 2 } };
-export const Empty: Story = { args: { segments: [], totals: { totalRunKm: "0.0", totalSwimM: "0" } } };
+export const Empty: Story = { args: { segments: [], totals: { totalRunKm: "0.0", totalSwimM: "0", runCount: 0, swimCount: 0, longestRunKm: "0.0", longestSwimM: "0" } } };
