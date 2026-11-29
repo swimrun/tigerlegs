@@ -1,6 +1,8 @@
 import { expect, it } from "vitest";
-import { statSync } from "node:fs";
+import { readFileSync, statSync } from "node:fs";
 import { SAMPLE_COURSES, sampleFiles } from "../../src/client/sample-courses.ts";
+import { analyzeGpx } from "../../src/client/analyze.ts";
+import { parseGPX } from "../../src/client/gpx-parser.ts";
 
 it("every variant has a description and ids are unique within the site", () => {
   const ids = new Set<string>();
@@ -45,10 +47,19 @@ it("the 2025 race day recording is the canonical variant of Het Rondje Eilanden,
   expect(rondje.variants.find((variant) => variant.id === "lintjes-opruimen")?.source).toEqual("Rondje_Eilanden_lintjes_opruimen.gpx");
 });
 
-it("Het Rondje Eilanden has a race day, a clean-up and a training variant, and Rhederlaag has four variants", () => {
+it("Het Rondje Eilanden has a race day, a clean-up, a measured course and a training variant, and Rhederlaag has four variants", () => {
   const rondje = SAMPLE_COURSES.find((course) => course.id === "rondje-eilanden");
-  expect(rondje?.variants.map((variant) => variant.id)).toEqual(["race-day", "lintjes-opruimen", "training"]);
+  expect(rondje?.variants.map((variant) => variant.id)).toEqual(["race-day", "lintjes-opruimen", "course-measured", "training"]);
   const rhederlaag = SAMPLE_COURSES.find((course) => course.id === "rhederlaag");
   expect(rhederlaag?.variants.length).toEqual(4);
   expect(rhederlaag?.variants.some((variant) => variant.id === "bird-breeding-season")).toBeTruthy();
+});
+
+it("every sample GPX parses and is analysed into at least one segment", () => {
+  for (const [source] of sampleFiles()) {
+    const parsed = parseGPX(readFileSync(`test-data/${source}`, "utf8"));
+    expect(parsed.ok, `${source} does not parse`).toBeTruthy();
+    if (!parsed.ok) continue;
+    expect(analyzeGpx(parsed.value).segments.length > 0, `${source} gives no segment`).toBeTruthy();
+  }
 });

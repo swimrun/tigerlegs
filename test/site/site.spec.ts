@@ -250,11 +250,14 @@ test("the extractor offers the variants of a course in a dropdown with a descrip
   await expect(page.locator("[data-sample-menu]")).not.toHaveAttribute("open", "");
   await openSamples(page);
   const rondje = page.locator('[data-course="rondje-eilanden"]');
-  await expect(rondje.locator("option")).toHaveCount(3);
+  await expect(rondje.locator("option")).toHaveCount(4);
   await expect(rondje.locator("[data-variant-description]")).toContainText("Main variant");
   await expect(rondje.locator("[data-variant-description]")).toContainText("swim A of about 400 m");
   await rondje.locator("select").selectOption("lintjes-opruimen");
   await expect(rondje.locator("[data-variant-description]")).toContainText("island 3 to 5");
+  await rondje.locator("select").selectOption("course-measured");
+  await expect(rondje.locator("[data-variant-description]")).toContainText("afstandmeten.nl");
+  await expect(rondje.getByRole("button", { name: "Load" })).toBeEnabled();
   await rondje.locator("select").selectOption("training");
   await expect(rondje.locator("[data-variant-description]")).toContainText("GPX to be added");
   await expect(rondje.getByRole("button", { name: "Load" })).toBeDisabled();

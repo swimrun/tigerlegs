@@ -88,6 +88,15 @@ export const SAMPLE_COURSES: readonly SampleCourse[] = [
         source: "Rondje_Eilanden_lintjes_opruimen.gpx",
       },
       {
+        id: "course-measured",
+        label: "Course as measured",
+        description:
+          "The course as drawn and measured on afstandmeten.nl in 2026, not a recording: the times in the file are made up, so only the shape of the course counts.",
+        canonical: false,
+        file: "rondje-eilanden-parcours.gpx",
+        source: "het-rondje-eilanden-vinkeveen.gpx",
+      },
+      {
         id: "training",
         label: "Training",
         description: "When training, the first stretch (swim A) is run instead of swum.",
@@ -144,6 +153,19 @@ export const SAMPLE_COURSES: readonly SampleCourse[] = [
       canonical: true,
       file: "ruegen-swimrun.gpx",
       source: "Ötillö_Rügen_met_Sander_SwimRun_World_Serious_.gpx",
+    }],
+  },
+  {
+    id: "butgenbach",
+    name: "EcoSwimRun Butgenbach",
+    variants: [{
+      id: "dauphin-2027-05-17",
+      label: "Parcours Dauphin, 17 May 2027",
+      description:
+        "The 18.8 km course of the EcoSwimRun in Butgenbach, in the Belgian Ardennes, on Whit Monday 17 May 2027. A course from Openrunner with two aid stations and no recording: the times in the file are made up.",
+      canonical: true,
+      file: "ecoswimrun-butgenbach.gpx",
+      source: "ecoswimrun_butgenbach_188_km-15710140-1795978708-275.gpx",
     }],
   },
   {
