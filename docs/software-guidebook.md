@@ -1361,7 +1361,7 @@ This chapter describes how the system reaches production.
 
 `.github/workflows/pages.yml` installs npm dependencies, runs the unit tests (`npm test`), builds the Worker/assets and Astro pages, checks site types, and runs Playwright browser tests on pull requests and pushes to `main`. Only `main` publishes `dist/` to GitHub Pages. Feature branches do not deploy automatically.
 
-The build generates `index.html`, `about.html`, `guidebook.html` and one HTML page per ADR. Public links and assets use the `/tigerlegs/` base path; direct navigation does not require a backend router or a 404 SPA fallback. The `README.md` in the repository root holds the build/preview commands.
+The build generates `index.html`, `about.html`, `guidebook.html` and one HTML page per ADR. Public links and assets use the `/tigerlegs/` base path; direct navigation does not require a backend router or a 404 SPA fallback. The commands to run, build and test the site and the optional back end on your own machine are in the README, and only there, so that they are not kept in two places: [Getting started](https://github.com/swimrun/tigerlegs/blob/main/README.md#1-getting-started), [Build and test](https://github.com/swimrun/tigerlegs/blob/main/README.md#2-build-and-test) and [Back end (optional)](https://github.com/swimrun/tigerlegs/blob/main/README.md#3-back-end-optional), with its environment variables and the CORS rule.
 
 ## 11. Operation and support
 
@@ -1375,11 +1375,9 @@ The optional Node.js API exposes `GET /api/v1/health`; it needs no `Origin` head
 
 This chapter lists what you need to work on the code.
 
-You need npm and Node.js 22.23.4 or newer (PlantUML with Java only to redraw the diagrams); `.nvmrc` pins Node 24, which CI also uses (`nvm use` picks it up). Run `npm ci` first; npm manages the dependency tree used by the site build and the unit tests.
+The commands to install, run, build and test are in the README, and only there: [Requirements and Getting started](https://github.com/swimrun/tigerlegs/blob/main/README.md#1-getting-started) and [Build and test](https://github.com/swimrun/tigerlegs/blob/main/README.md#2-build-and-test). This chapter gives what the README does not.
 
-`npm run dev` prepares the Worker, samples and styling, then starts Astro at `http://localhost:8123/tigerlegs/`. `npm run build` generates the production site in `dist/`; `npm run preview` serves that build locally. No API service is needed for these workflows.
-
-`npm test` (Vitest) runs the analysis, documentation and domain unit and integration tests. `npm run check` checks the Astro/React code. After building and installing Chromium with `npx playwright install chromium`, `npm run test:site` checks static deep links, ADR publication, React imports/selection, Worker thresholds, terrain consent and mobile layout on a plain static server.
+`npm test` (Vitest) runs the analysis, documentation and domain unit and integration tests. `npm run test:site` checks static deep links, ADR publication, React imports and selection, Worker thresholds, terrain consent and mobile layout on a plain static server, after you have built the site and installed Chromium. No API service is needed for these workflows.
 
 For development you can run your own Overpass server, with a one-time import of a regional extract, so that recording test fixtures does not hit the public servers; see [local-overpass.md](./local-overpass.md) (a service of `docker-compose.yml`, data in the git-ignored `overpass-data/`). The browser client retries a busy public server with exponential backoff and caches the water of an area for a week.
 

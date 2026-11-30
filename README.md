@@ -123,9 +123,9 @@ For the longer horizon — terrain milestones, the Garmin Connect IQ data field 
 - [x] GPX parsing with swim and run segment detection
 - [x] Interactive Leaflet map with colour-coded segments
 - [x] Segment distance table with totals
-- [ ] Highlighting that links the map and the table
-- [ ] Toggle for the swim-first column order (default off, so run first)
-- [ ] Toggle for a cumulative distance column
+- [x] Highlighting that links the map and the table
+- [x] Toggle for the swim-first column order (default off, so run first)
+- [x] Toggle for a cumulative distance column
 - [ ] Toggle between kilometres and metres, and miles and yards
 - [ ] Elevation profile per segment
 - [ ] Support for GPX conventions beyond Openrunner
