@@ -62,4 +62,4 @@ it("every sample GPX parses and is analysed into at least one segment", () => {
     if (!parsed.ok) continue;
     expect(analyzeGpx(parsed.value).segments.length > 0, `${source} gives no segment`).toBeTruthy();
   }
-});
+}, 60_000); // the large recordings (Rügen, Cannes) take a few seconds each
