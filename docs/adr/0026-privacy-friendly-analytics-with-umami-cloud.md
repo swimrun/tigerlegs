@@ -2,7 +2,7 @@
 
 ## 1. Status
 
-Proposed. The tracker is not on the site yet: this record and the guidebook come first, as the privacy principle in the guidebook asks.
+Accepted on 30 November 2026, option A for now. This record and the guidebook came first, as the privacy principle in the guidebook asks, and the tracker went on the site in the same change. Revisit when a back end runs on our own server.
 
 ## 2. Context
 
