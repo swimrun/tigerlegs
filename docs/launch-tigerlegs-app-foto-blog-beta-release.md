@@ -116,7 +116,7 @@ Ik ben bezig een jaarplanning te maken, en in TigerLegs zit ook een kleine train
 
 ## Wie heeft er een Swimrun GPX voor me?
 
-**Probeer de bèta** met een van de voorbeelden, of met een parcours of trainingsrondje dat je goed kent. Ik ben vooral benieuwd naar bestanden waarvan je zelf weet waar de wissels zitten. Maakt TigerLegs van twee zwemmetjes één lange zwem? Zet hij een wissel op de verkeerde plek? Of mist hij precies het korte oversteekje dat jouw rondje zo leuk maakt? Laat het me weten in de reacties, of [maak een issue aan op GitHub](https://github.com/swimrun/tigerlegs/issues). Je mag me het GPX-bestand ook rechtstreeks sturen via WhatsApp (of liever Signal).
+**Probeer de bèta** met een van de voorbeelden, of met een parcours of trainingsrondje dat je goed kent. Ik ben vooral benieuwd naar bestanden waarvan je zelf weet waar de wissels zitten. Maakt TigerLegs van twee korte swims één lange swim? Zet hij een wissel op de verkeerde plek? Of mist hij precies het korte oversteekje dat jouw rondje zo leuk maakt? Laat het me weten in de reacties, of [maak een issue aan op GitHub](https://github.com/swimrun/tigerlegs/issues). Je mag me het GPX-bestand ook rechtstreeks sturen via WhatsApp (of liever Signal).
 
 ---
 
@@ -144,7 +144,7 @@ https://www.rockmanswimrun.com/rockman-info
 
 ## Hoe ver nog tot het water?
 
-Tijdens een wedstrijd wil ik soms gewoon even op mijn pols kijken. Hoe ver is het nog tot de volgende wissel? En hoe lang is de zwem die eraan komt? Dat is het idee achter de **Garmin-app** waar ik nu aan werk. Vooral handig als de afstanden op m’n paddle alweer half zijn weggeveegd.
+Zou het niet gaaf zijn als je horloge precies weet en kan aangeven waar je in je swimrun zit? Hoe ver is het nog tot de volgende wissel? En hoe lang is de swim die eraan komt? Dat is het idee achter de **Garmin-app** waar ik nu aan werk. Vooral handig als de afstanden op m’n paddle alweer half zijn weggeveegd.
 
 ![Banner “Garmin Connect IQ data field – TigerLegs”: een rennende tijger, een zwemmende tijger met TGRE-pet en twee apen met een horloge dat “RUN 4/14, NEXT SWIM” toont](tigerlegs-garmin-connect-iq-data-field-banner.png)
 

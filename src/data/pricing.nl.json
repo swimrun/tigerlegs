@@ -4,7 +4,7 @@
   "statusTitle": "In ontwikkeling, en voorlopig gratis",
   "status": "TigerLegs is in ontwikkeling en in bèta. We zoeken testers: iedereen mag het gratis uitproberen, zolang je problemen maar bij Bart meldt. Voorlopig is alles volledig gratis.",
   "freeTitle": "Segmenten ophalen is altijd gratis",
-  "free": "Een GPX-bestand laden en de zwem- en loopsegmenten ervan krijgen, met afstanden, op een kaart en in een tabel, blijft altijd gratis.",
+  "free": "Een GPX-bestand laden en de swim- en runsegmenten ervan krijgen, met afstanden, op een kaart en in een tabel, blijft altijd gratis.",
   "tigerTitle": "Waarom er een lidmaatschap is",
   "tiger": "Tijgers worden wereldwijd als bedreigd beschouwd op de rode lijst van de IUCN (Panthera, 2025). Projecten die helemaal gratis zijn en geen subsidie krijgen, lopen ook gevaar snel uit te sterven. Een lidmaatschap houdt TigerLegs in leven en onafhankelijk.",
   "pledgeTitle": "Onze belofte aan de tijger",
@@ -35,7 +35,7 @@
   "planned": "Gepland",
   "rows": [
     {
-      "feature": "Segmenten ophalen: zwemmen en lopen, afstanden, kaart en tabel",
+      "feature": "Segmenten ophalen: swims en runs, afstanden, kaart en tabel",
       "planned": false,
       "values": {
         "free": true,
