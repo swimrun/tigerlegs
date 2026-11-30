@@ -8,7 +8,7 @@ Accepted on 30 November 2026, option A for now. This record and the guidebook ca
 
 The site has no analytics today, so nothing says which pages and features are used. Issue #11 *Add privacy-friendly usage analytics with Umami* asks for page views without cookies, a Do Not Track switch, and an update of the privacy principle in the same commit. It was written for an Umami that runs on our own EU server (ADR-0004), with the script on our own domain.
 
-Umami offers a hosted service, Umami Cloud. At sign-up it asks for a data region, "This is where your data will reside. Once selected this cannot be changed." (observed on 30 November 2026), and the European Union was chosen. The tracker is one script tag with a website ID. The ID is not a secret: it stands in the HTML of every page.
+Umami offers a hosted service, Umami Cloud. At sign-up it asks for a data region, "This is where your data will reside. Once selected this cannot be changed." (observed on 30 November 2026; [screenshot of the sign-up page](../umami-cloud-select-data-region.png)), and the European Union was chosen. The tracker is one script tag with a website ID. The ID is not a secret: it stands in the HTML of every page.
 
 What Umami says about itself is little. Its FAQ states that "Umami's web tracker does not use cookies" and that "GDPR compliance depends on how you configure and use it" (Umami, n.d.-a). It says nothing about IP addresses, localStorage, how visitors are told apart, or where data is stored; the FAQ gives no region. The tracker can be limited to domains, can be switched off when the browser sends Do Not Track, and can leave out the search part of the URL (Umami, n.d.-b).
 
