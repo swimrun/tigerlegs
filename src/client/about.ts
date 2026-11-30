@@ -16,4 +16,18 @@ document.addEventListener("astro:page-load", () => {
   globalThis.addEventListener("scroll", updateReveal, { passive: true, signal: abort.signal });
   globalThis.addEventListener("resize", updateReveal, { signal: abort.signal });
   updateReveal();
+
+  // The statistics of Umami are only loaded after a click, so visiting the page sends nothing to Umami Cloud beyond its page counter.
+  document.getElementById("analytics-load")?.addEventListener("click", () => {
+    const slot = document.getElementById("analytics-slot");
+    const src = slot?.dataset.src;
+    if (!slot || !src) return;
+    const frame = document.createElement("iframe");
+    frame.src = src;
+    frame.title = "Umami: TigerLegs";
+    frame.className = "h-[720px] w-full border-0";
+    frame.loading = "lazy";
+    frame.referrerPolicy = "no-referrer";
+    slot.replaceChildren(frame);
+  });
 });

@@ -241,6 +241,35 @@ import SiteLayout from '../layouts/SiteLayout.astro';
       </p>
     </section>
 
+    <section class="space-y-2">
+      <h2 class="border-l-4 border-amber-500 pl-3 text-lg font-semibold">
+        <span lang="en">Usage statistics</span>
+        <span lang="nl">Gebruiksstatistieken</span>
+        <span lang="fr">Statistiques d'utilisation</span>
+        <span lang="de">Nutzungsstatistiken</span>
+      </h2>
+      <p>
+        <span lang="en">TigerLegs counts page views with Umami Cloud (see Your data). The figures are public.</span>
+        <span lang="nl">TigerLegs telt paginaweergaven met Umami Cloud (zie Jouw gegevens). De cijfers zijn openbaar.</span>
+        <span lang="fr">TigerLegs compte les pages vues avec Umami Cloud (voir Vos données). Les chiffres sont publics.</span>
+        <span lang="de">TigerLegs zählt Seitenaufrufe mit Umami Cloud (siehe Deine Daten). Die Zahlen sind öffentlich.</span>
+      </p>
+      <div id="analytics-slot" class="text-left" data-src="https://cloud.umami.is/analytics/eu/share/l7fQTdy6VXLHLFVf">
+        <button type="button" id="analytics-load" class="rounded bg-amber-500 px-4 py-2 font-medium text-stone-950 hover:bg-amber-400">
+          <span lang="en">Show the usage statistics from Umami</span>
+          <span lang="nl">Toon de gebruiksstatistieken van Umami</span>
+          <span lang="fr">Afficher les statistiques d'utilisation d'Umami</span>
+          <span lang="de">Nutzungsstatistiken von Umami anzeigen</span>
+        </button>
+        <p class="mt-2 text-xs text-stone-500">
+          <span lang="en">Loading this contacts Umami Cloud, which can see your IP address.</span>
+          <span lang="nl">Hiermee maak je verbinding met Umami Cloud, dat je IP-adres kan zien.</span>
+          <span lang="fr">Cela contacte Umami Cloud, qui peut voir votre adresse IP.</span>
+          <span lang="de">Dabei wird Umami Cloud kontaktiert, das deine IP-Adresse sehen kann.</span>
+        </p>
+      </div>
+    </section>
+
     <div class="tiger-fade" aria-hidden="true"></div>
   </main>
 

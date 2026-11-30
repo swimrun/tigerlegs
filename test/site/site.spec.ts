@@ -539,6 +539,17 @@ test("no page logs an error to the console, in any language", async ({ page }) =
   expect(problems).toEqual([]);
 });
 
+test("the About page loads the usage statistics of Umami only after a click", async ({ page }) => {
+  const asked: string[] = [];
+  await page.route("**/cloud.umami.is/**", route => { asked.push(route.request().url()); return route.fulfill({ contentType: "text/html", body: "<p>stub</p>" }); });
+  await page.goto("about.html");
+  await expect(page.locator("iframe")).toHaveCount(0);
+  expect(asked.filter(url => url.includes("/share/")), "nothing of the share page is asked before the click").toEqual([]);
+  await page.locator("#analytics-load").click();
+  await expect(page.locator("#analytics-slot iframe")).toHaveAttribute("src", "https://cloud.umami.is/analytics/eu/share/l7fQTdy6VXLHLFVf");
+  await expect(page.locator("#analytics-slot iframe")).toHaveAttribute("title", "Umami: TigerLegs");
+});
+
 test("the About page links to Dave's List of swimrun races", async ({ page }) => {
   await page.goto("about.html");
   await expect(page.locator('main > div[lang="en"]').getByRole("link", { name: "Dave's List" })).toHaveAttribute("href", "https://lowtideboyz.com/swimrun-races");
