@@ -20,6 +20,13 @@ Two kinds of GPX file go in, and what the tool can use differs:
 
 TIGERLegs stands for *Terrain-Informed Gpx Extractor: LEts Go Swimrun!* (TIGE-R + LEGS). The tiger is also a nod to Team Groot Rondje Eilanden (TGRE), since a tiger is an amphibious animal and a good swimmer.
 
+<p>
+  <img src="./public/img/bengal-tiger-tadoba.jpg" alt="A Bengal tiger crosses a red dirt road in Tadoba, India, and looks back at the camera" width="380">
+  <img src="./public/img/siberian-tiger-tomak.jpg" alt="A Siberian tiger walks through fresh snow" width="380">
+</p>
+
+*A Bengal tiger in Tadoba (India) and a Siberian tiger in the snow. Photos: "[Panthera tigris tigris Tadoba India wild tiger](https://commons.wikimedia.org/wiki/File:Panthera_tigris_tigris_Tadoba_India_wild_tiger.jpg)" by Grassjewel and "[P.t.altaica Tomak Male](https://commons.wikimedia.org/wiki/File:P.t.altaica_Tomak_Male.jpg)" by Appaloosa, both [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons, scaled down.*
+
 **Requirements:** [Node.js](https://nodejs.org/en/download) 22.23 or newer with npm (version 24 is pinned in `.nvmrc`), for the site, the back end, the tests and the build tasks; PlantUML with Java, only to redraw the diagrams in the guidebook (`npm run diagrams`); and a modern web browser. The maintainers develop on macOS and have not tested other platforms.
 
 ## 1. Getting started
