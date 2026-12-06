@@ -5,6 +5,7 @@ import {
   classifyCoordinates,
   fetchTrackCorridor,
   lookupTerrain,
+  OVERPASS_USER_AGENT,
   pointInPolygon,
   queryOSM,
   type CorridorFeatures,
@@ -460,6 +461,24 @@ it("fetchTrackCorridor - parses Overpass response into CorridorFeatures", async 
     expect(corridor.roads[0].tags.highway).toEqual("residential");
     expect(corridor.paths.length).toEqual(1);
     expect(corridor.paths[0].tags.highway).toEqual("path");
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+it("fetchTrackCorridor - names Tigerlegs in the User-Agent, as overpass-api.de refuses a generic one", async () => {
+  let sentHeaders = new Headers();
+
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = (_url: string | URL | Request, init?: RequestInit) => {
+    sentHeaders = new Headers(init?.headers);
+    return Promise.resolve(new Response(JSON.stringify({ elements: [] }), { status: 200 }));
+  };
+
+  try {
+    await fetchTrackCorridor([{ lat: 45.0, lon: 5.0 }], 30);
+    expect(sentHeaders.get("User-Agent")).toEqual(OVERPASS_USER_AGENT);
+    expect(OVERPASS_USER_AGENT).toContain("https://swimrun.group");
   } finally {
     globalThis.fetch = originalFetch;
   }

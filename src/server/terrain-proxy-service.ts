@@ -44,6 +44,12 @@ function getOverpassApiUrl(): string {
   return process.env.OVERPASS_API_URL ?? "https://overpass-api.de/api/interpreter";
 }
 
+/**
+ * overpass-api.de answers 406 Not Acceptable to a generic User-Agent such as Node's default `node`;
+ * a User-Agent that names the application and a contact URL is let through.
+ */
+export const OVERPASS_USER_AGENT = "Tigerlegs (+https://swimrun.group)";
+
 // --- Point-in-polygon (ray casting algorithm) ---
 
 /**
@@ -239,7 +245,10 @@ export async function fetchTrackCorridor(
 
   const response = await fetch(apiUrl, {
     method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    headers: {
+      "Content-Type": "application/x-www-form-urlencoded",
+      "User-Agent": OVERPASS_USER_AGENT,
+    },
     body: `data=${encodeURIComponent(query)}`,
   });
 
