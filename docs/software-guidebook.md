@@ -1371,6 +1371,10 @@ The static frontend has no application-server health endpoint. GitHub Actions re
 
 The optional Node.js API exposes `GET /api/v1/health`; it needs no `Origin` header, so a monitor can call it when that service is deployed.
 
+The API is described in OpenAPI 3.1, as ADR-0005 announced: [src/server/openapi.yaml](../src/server/openapi.yaml), written by hand and served at `/api/openapi.yaml`, with Swagger UI at `/api/docs`. Swagger UI is loaded from the jsdelivr CDN, so the API image still installs no dependency. A server test fails when the description and the router name different operations.
+
+The terrain endpoints refuse a request whose `Origin` header names a site outside `ALLOWED_ORIGINS`, and allow a request without an `Origin` header. A browser sends none on a same-origin GET, such as "Try it out" in Swagger UI, and neither do curl or a monitor. The check keeps other websites from calling the API from a browser; it is no access control, because a non-browser client can send any `Origin`.
+
 ## 12. Development environment
 
 This chapter lists what you need to work on the code.

@@ -83,7 +83,7 @@ it("Responses include Content-Type: application/json", async () => {
 
 // --- Origin validation ---
 
-it("Non-health endpoints reject requests without valid Origin", async () => {
+it("Non-health endpoints reject requests from a foreign Origin", async () => {
   const handler = createTestRouter();
   const request = new Request(`${BACKEND_ORIGIN}/api/v1/terrain/lookup?lat=45&lon=6`, {
     headers: { Origin: "http://evil.example.com" },
@@ -111,6 +111,39 @@ it("Non-health endpoints accept requests from allowed origins", async () => {
   } finally {
     vi.unstubAllGlobals();
   }
+});
+
+it("Non-health endpoints accept requests without an Origin header", async () => {
+  // A same-origin GET (Swagger UI, a typed URL) or curl sends no Origin; the invalid latitude stops it before Overpass.
+  const handler = createTestRouter();
+  const request = new Request(`${BACKEND_ORIGIN}/api/v1/terrain/lookup?lat=91&lon=6`);
+  const response = await handler(request);
+
+  expect(response.status).toBe(400);
+  const body = await response.json() as ApiBody;
+  expect(body.code).toBe("INVALID_COORDINATES");
+});
+
+// --- API documentation ---
+
+it("GET /api/openapi.yaml returns the OpenAPI description", async () => {
+  const handler = createTestRouter();
+  const response = await handler(new Request(`${BACKEND_ORIGIN}/api/openapi.yaml`));
+
+  expect(response.status).toBe(200);
+  expect(response.headers.get("Content-Type")).toContain("application/yaml");
+  expect(await response.text()).toMatch(/^openapi: 3\./m);
+});
+
+it("GET /api/docs returns Swagger UI pointing at the OpenAPI description", async () => {
+  const handler = createTestRouter();
+  const response = await handler(new Request(`${BACKEND_ORIGIN}/api/docs`));
+
+  expect(response.status).toBe(200);
+  expect(response.headers.get("Content-Type")).toContain("text/html");
+  const html = await response.text();
+  expect(html).toContain("SwaggerUIBundle");
+  expect(html).toContain('"/api/openapi.yaml"');
 });
 
 // --- CORS headers ---

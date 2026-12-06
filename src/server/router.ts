@@ -64,8 +64,16 @@ function isValidCoordinate(lat: number, lon: number): boolean {
 }
 
 function isAllowedOrigin(origin: string | null, allowedOrigins: string[]): boolean {
-  if (!origin) return false;
-  return allowedOrigins.includes(origin);
+  return allowedOrigins.includes(origin ?? "");
+}
+
+/**
+ * A browser sends no Origin header on a same-origin GET or when a URL is typed in, and neither do curl or a
+ * monitor; only a request that names a foreign site is refused. This is no access control: any non-browser
+ * client can send any Origin.
+ */
+function isRefusedOrigin(origin: string | null, allowedOrigins: string[]): boolean {
+  return origin !== null && !isAllowedOrigin(origin, allowedOrigins);
 }
 
 function getCorsHeaders(
@@ -104,6 +112,19 @@ async function serveStaticFile(
   } catch {
     return null;
   }
+}
+
+/** Serve a file that sits next to this module, such as the OpenAPI description. */
+async function serveDocsFile(
+  name: string,
+  contentType: string,
+  requestId: string,
+): Promise<Response> {
+  const content = await readFile(new URL(`./${name}`, import.meta.url));
+  return new Response(new Uint8Array(content), {
+    status: 200,
+    headers: { "Content-Type": contentType, "X-Request-Id": requestId },
+  });
 }
 
 function getContentType(path: string): string {
@@ -270,9 +291,17 @@ export function createRouter(
       return addHeaders(response, commonHeaders);
     }
 
+    // Route: the OpenAPI description and Swagger UI (ADR-0005)
+    if (path === "/api/openapi.yaml" && method === "GET") {
+      return serveDocsFile("openapi.yaml", "application/yaml; charset=utf-8", requestId);
+    }
+    if (path === "/api/docs" && method === "GET") {
+      return serveDocsFile("api-docs.html", "text/html; charset=utf-8", requestId);
+    }
+
     // For non-health API endpoints, validate origin
     if (path.startsWith("/api/")) {
-      if (!isAllowedOrigin(origin, allowedOrigins)) {
+      if (isRefusedOrigin(origin, allowedOrigins)) {
         const response = errorResponse(
           "Request origin not allowed",
           "FORBIDDEN_ORIGIN",

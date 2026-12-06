@@ -1,0 +1,159 @@
+# The description of the Node.js API (ADR-0005), written by hand.
+# Served at /api/openapi.yaml and shown by Swagger UI at /api/docs.
+# test: src/server/openapi.test.ts fails when this file and the router disagree.
+openapi: 3.1.0
+info:
+  title: Tigerlegs API
+  version: 1.0.0
+  description: >-
+    Optional back end of Tigerlegs: a cached proxy that asks OpenStreetMap (via Overpass) whether a
+    coordinate lies on water or on land. The analysis itself runs in the browser; no trackpoints are stored.
+    Terrain endpoints refuse a request whose `Origin` header is not in `ALLOWED_ORIGINS`;
+    a request without an `Origin` header (same origin, curl) is allowed.
+  license:
+    name: See the repository
+    url: https://github.com/swimrun/tigerlegs
+servers:
+  - url: /
+    description: This server
+tags:
+  - name: health
+  - name: terrain
+paths:
+  /api/v1/health:
+    get:
+      tags: [health]
+      summary: Check that the API runs
+      description: Needs no `Origin` header, so a monitor can call it.
+      operationId: getHealth
+      responses:
+        "200":
+          description: The API runs.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status]
+                properties:
+                  status:
+                    type: string
+                    const: ok
+  /api/v1/terrain/lookup:
+    get:
+      tags: [terrain]
+      summary: Look up the terrain at one coordinate
+      operationId: lookupTerrain
+      parameters:
+        - name: lat
+          in: query
+          required: true
+          schema: { $ref: "#/components/schemas/Latitude" }
+          example: 51.9851
+        - name: lon
+          in: query
+          required: true
+          schema: { $ref: "#/components/schemas/Longitude" }
+          example: 5.8987
+      responses:
+        "200":
+          description: The terrain at the coordinate.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/TerrainResult" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "403": { $ref: "#/components/responses/ForbiddenOrigin" }
+        "502": { $ref: "#/components/responses/UpstreamError" }
+  /api/v1/terrain/batch:
+    post:
+      tags: [terrain]
+      summary: Look up the terrain at up to 100 coordinates
+      operationId: lookupTerrainBatch
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [coordinates]
+              properties:
+                coordinates:
+                  type: array
+                  maxItems: 100
+                  items: { $ref: "#/components/schemas/Coordinate" }
+            example:
+              coordinates:
+                - { lat: 51.9851, lon: 5.8987 }
+                - { lat: 51.9862, lon: 5.9012 }
+      responses:
+        "200":
+          description: The terrain at each coordinate, in the order of the request.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [results]
+                properties:
+                  results:
+                    type: array
+                    items: { $ref: "#/components/schemas/TerrainResult" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "403": { $ref: "#/components/responses/ForbiddenOrigin" }
+        "502": { $ref: "#/components/responses/UpstreamError" }
+components:
+  schemas:
+    Latitude:
+      type: number
+      minimum: -90
+      maximum: 90
+    Longitude:
+      type: number
+      minimum: -180
+      maximum: 180
+    Coordinate:
+      type: object
+      required: [lat, lon]
+      properties:
+        lat: { $ref: "#/components/schemas/Latitude" }
+        lon: { $ref: "#/components/schemas/Longitude" }
+    TerrainResult:
+      type: object
+      required: [coordinate, terrainType, hasRoadData]
+      properties:
+        coordinate: { $ref: "#/components/schemas/Coordinate" }
+        terrainType:
+          type: string
+          enum: [water, land, unknown]
+        hasRoadData:
+          type: boolean
+    Error:
+      type: object
+      required: [error, code]
+      properties:
+        error:
+          type: string
+          description: A message for the developer.
+        code:
+          type: string
+          enum:
+            - INVALID_COORDINATES
+            - INVALID_REQUEST_BODY
+            - BATCH_TOO_LARGE
+            - FORBIDDEN_ORIGIN
+            - UPSTREAM_ERROR
+            - NOT_FOUND
+  responses:
+    BadRequest:
+      description: Missing or invalid coordinates, an invalid body, or more than 100 coordinates.
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    ForbiddenOrigin:
+      description: The `Origin` header names a site that is not in `ALLOWED_ORIGINS`.
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    UpstreamError:
+      description: The Overpass server failed or did not answer.
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
